@@ -1,0 +1,7 @@
+name: astrbot_plugin_silent_filter
+desc: 检测 LLM 回复中的 <STAY_SILENT> 标记并阻止消息发送，用于多 bot 群聊场景下的自主沉默判断
+short_desc: 沉默标记过滤插件
+display_name: SilentFilter 沉默过滤器
+version: 1.0.0
+author: Jipai
+repo: 
